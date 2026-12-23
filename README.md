@@ -1,10 +1,10 @@
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3200&pause=1000&color=4ADE80&center=false&vCenter=true&width=650&lines=I+am+a+Front-End+Developer+%E2%9C%A8;I+am+a+Backend+Learner+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3200&pause=1000&color=4ADE80&center=false&vCenter=true&width=680&lines=%E2%9C%A8+I+am+a+Front-End+Developer;%F0%9F%9A%80+Currently+Exploring+Backend+Development;%F0%9F%92%BC+Searching+for+Remote+Jobs" alt="Typing SVG" />
 </p>
 
 ## Introduction
 
-I am a Front-End developer who enjoys building clean, responsive, and interactive web applications using React, Next.js, and modern JavaScript (ES6+). I have hands-on experience creating dynamic user interfaces, landing pages, and e-commerce storefronts with Tailwind CSS, Bootstrap, HTML5, CSS3, and `localStorage`, and deploying projects with Git, GitHub, and Vercel. Currently, I am learning backend development to become a well-rounded full-stack developer.
+I am a Front-End developer who enjoys building clean, responsive, and interactive web applications using React, Next.js, and modern JavaScript (ES6+). I have hands-on experience creating dynamic user interfaces, landing pages, and e-commerce storefronts with Tailwind CSS, Bootstrap, HTML5, CSS3, and `localStorage`, and deploying projects with Git, GitHub, and Vercel. Currently, I am exploring backend development and searching for remote jobs.
 
 ## ⚡ Technical Skills
 
@@ -57,4 +57,4 @@ I am a Front-End developer who enjoys building clean, responsive, and interactiv
 
 ## Conclusion
 
-I am a dedicated Front-End developer who loves crafting clean, responsive interfaces and shipping real projects while steadily learning backend development. Always eager to improve, explore new technologies, and write well-structured code.
+I am a dedicated Front-End developer who loves crafting clean, responsive interfaces and shipping real projects while exploring backend development. Currently searching for remote jobs, always eager to learn, and focused on writing well-structured code.
