@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=4ADE80&center=false&vCenter=true&width=560&lines=I'm+in;Front-End+Developer+(React+%7C+Next.js);Currently+learning+backend+development." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=4ADE80&center=false&vCenter=true&width=420&lines=I'm+in;I+am+a+frontend+dev;I+am+learning" alt="Typing SVG" />
 </p>
 
 ## Introduction
