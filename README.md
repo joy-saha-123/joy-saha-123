@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=4ADE80&center=false&vCenter=true&width=480&lines=I'm+in;Front-End+Developer;Currently+learning+backend" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=4ADE80&center=false&vCenter=true&width=560&lines=I'm+in;Front-End+Developer+(React+%7C+Next.js);Currently+learning+backend+development." alt="Typing SVG" />
 </p>
 
 ## Introduction
@@ -18,8 +18,9 @@ I am a Front-End developer with expertise in building responsive and interactive
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### Back-End Development
+### Back-End Development (Learning)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
 ### Deployment & Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -31,3 +32,28 @@ I am a Front-End developer with expertise in building responsive and interactive
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Git Bash](https://img.shields.io/badge/Git_Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![144Hz Display](https://img.shields.io/badge/144Hz-Display-111827?style=for-the-badge)
+
+## 📊 Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=joy-saha-123&show_icons=true&theme=dark&hide_border=true" alt="joy-saha-123 GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joy-saha-123&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=joy-saha-123&theme=dark&hide_border=true" alt="GitHub Streak" />
+</p>
+
+## 🔗 Links
+[![GitHub](https://img.shields.io/badge/GitHub-joy--saha--123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joy-saha-123)
+[![Vercel](https://img.shields.io/badge/Vercel-Deployments-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com)
+
+## 🎨 Design Tools
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+## ☕ Support
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-joy--saha--123-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/joy-saha-123)
+
+## Conclusion
+
+I am a self-motivated front-end developer who enjoys turning clean layouts into fast, responsive web apps while continuously expanding into backend development. I care about modular code, practical UI details, and shipping real projects end to end.
