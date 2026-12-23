@@ -1,10 +1,10 @@
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=4ADE80&center=false&vCenter=true&width=480&lines=I'm+in;I+am+a+Front-End+Developer;Currently+learning+backend." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=4ADE80&center=false&vCenter=true&width=500&lines=I+am+a+Front-End+Dev;Currently+Learning+Backend" alt="Typing SVG" />
 </p>
 
 ## Introduction
 
-I am a Front-End developer with expertise in building responsive and interactive web applications using React, Next.js, and modern JavaScript (ES6+). I have experience creating dynamic user interfaces, landing pages, and e-commerce storefronts with Tailwind CSS and component-driven architecture. I am also familiar with HTML5, CSS3, DOM manipulation, `localStorage`, and version control with Git, GitHub, and Vercel. Currently learning backend development.
+I am a Front-End developer who enjoys building clean, responsive, and interactive web applications using React, Next.js, and modern JavaScript (ES6+). I have hands-on experience creating dynamic user interfaces, landing pages, and e-commerce storefronts with Tailwind CSS, Bootstrap, HTML5, CSS3, and `localStorage`, and deploying projects with Git, GitHub, and Vercel. Currently, I am learning backend development to become a well-rounded full-stack developer.
 
 ## ⚡ Technical Skills
 
@@ -57,4 +57,4 @@ I am a Front-End developer with expertise in building responsive and interactive
 
 ## Conclusion
 
-I am a self-motivated front-end developer who enjoys turning clean layouts into fast, responsive web apps while continuously expanding into backend development. I care about modular code, practical UI details, and shipping real projects end to end.
+I am a dedicated Front-End developer who loves crafting clean, responsive interfaces and shipping real projects while steadily learning backend development. Always eager to improve, explore new technologies, and write well-structured code.
